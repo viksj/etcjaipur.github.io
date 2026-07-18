@@ -1,0 +1,51 @@
+@media (max-width: 1040px) {
+  .nav {
+    position: fixed;
+    inset: 118px 16px auto 16px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    padding: .75rem;
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .nav.is-open { display: flex; }
+  .menu-toggle { display: inline-grid; place-items: center; }
+  .nav-actions .hide-sm { display: none; }
+  .quick-grid, .feature-grid, .card-grid, .menu-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .split, .location-grid, .contact-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  body { padding-bottom: 56px; }
+  .container { width: min(100% - 24px, var(--max)); }
+  .announcement .container { justify-content: flex-start; }
+  .brand span:not(.brand-mark) { max-width: 190px; line-height: 1.15; }
+  .nav-wrap { min-height: 70px; }
+  .hero { min-height: auto; }
+  .hero::before { background: linear-gradient(180deg, rgba(23,20,19,.72), rgba(23,20,19,.92)); }
+  .hero img { opacity: .7; }
+  .hero-content { padding: 4rem 0; }
+  .quick-strip { transform: none; padding: 1rem 0 0; background: var(--cream); }
+  .quick-grid, .feature-grid, .card-grid, .menu-grid, .gallery-grid { grid-template-columns: 1fr; }
+  .quick-item { border-right: 0; border-bottom: 1px solid var(--line); }
+  .quick-item:last-child { border-bottom: 0; }
+  .image-stack { grid-template-columns: 1fr; }
+  .image-stack img:first-child { grid-row: auto; aspect-ratio: 4 / 5; }
+  .toolbar { align-items: stretch; }
+  .search { max-width: none; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .mobile-action-bar { display: grid; }
+  .back-to-top { bottom: 4.6rem; }
+}
+
+@media (max-width: 380px) {
+  .button-row { align-items: stretch; }
+  .button-row .btn { width: 100%; }
+  .brand small { display: none; }
+  .brand-mark { width: 40px; height: 40px; }
+}

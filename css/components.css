@@ -1,0 +1,40 @@
+.callout {
+  border-left: 4px solid var(--copper);
+  background: rgba(185,111,60,.1);
+  padding: 1rem;
+  border-radius: var(--radius);
+}
+.pattern-band {
+  background:
+    linear-gradient(135deg, rgba(185,111,60,.12), rgba(140,154,118,.12)),
+    var(--paper);
+}
+.faq-list {
+  display: grid;
+  gap: .75rem;
+}
+.faq-list details {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.faq-list summary {
+  cursor: pointer;
+  font-weight: 900;
+}
+.no-js {
+  background: #fff3cd;
+  color: #4c3b00;
+  padding: 1rem;
+  text-align: center;
+}
+.privacy-text {
+  max-width: 860px;
+  display: grid;
+  gap: 1rem;
+}
+.privacy-text ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
